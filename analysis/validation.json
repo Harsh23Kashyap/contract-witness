@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "coverage": {
+    "pair_contract_decisions": 161051,
+    "reference_rows": 121,
+    "mutant_output_rows": 1210,
+    "contract_summaries": 11,
+    "minimal_witnesses_checked": true,
+    "all_conjunction_relations_checked": true
+  },
+  "planted_corruptions": {
+    "truth-bit": {
+      "rejected": true,
+      "reason": "truth bit mismatch"
+    },
+    "reference-output": {
+      "rejected": true,
+      "reason": "reference mismatch"
+    },
+    "summary-denominator": {
+      "rejected": true,
+      "reason": "denominator mismatch"
+    },
+    "missing-input": {
+      "rejected": true,
+      "reason": "input census missing"
+    }
+  },
+  "seconds": 0.1751778750003723,
+  "raw_sha256": "e18831069e510fc160f7521e9c4388c44b58c299bc9f0e48f8cd6f06806407f1"
+}
