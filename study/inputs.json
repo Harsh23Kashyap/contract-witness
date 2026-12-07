@@ -1,0 +1,85 @@
+{
+  "schema": "contract-witness-input-v1",
+  "alphabet": [
+    0,
+    1,
+    2
+  ],
+  "input_lengths": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "output_lengths": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "ordering": "shortlex: length first, then lexicographic",
+  "contracts": [
+    {
+      "id": "obligations-0",
+      "mask": 0
+    },
+    {
+      "id": "obligations-1",
+      "mask": 1
+    },
+    {
+      "id": "obligations-2",
+      "mask": 2
+    },
+    {
+      "id": "obligations-3",
+      "mask": 3
+    },
+    {
+      "id": "obligations-4",
+      "mask": 4
+    },
+    {
+      "id": "obligations-5",
+      "mask": 5
+    },
+    {
+      "id": "obligations-6",
+      "mask": 6
+    },
+    {
+      "id": "obligations-7",
+      "mask": 7
+    },
+    {
+      "id": "nonempty-patch",
+      "mask": null
+    },
+    {
+      "id": "source-set-count",
+      "mask": null
+    },
+    {
+      "id": "reference-oracle",
+      "mask": null
+    }
+  ],
+  "mutants": [
+    "empty",
+    "identity",
+    "stable-unique",
+    "sorted-unique",
+    "repeated-only",
+    "drop-first",
+    "drop-last",
+    "reverse-reference",
+    "sort-reference",
+    "double-reference-clipped"
+  ],
+  "source_partial_mask": 1,
+  "extension_mask": 7,
+  "source_task": "HumanEval/26: remove all values with multiplicity greater than one; retain order",
+  "source_mutant_example": "Pinned artifact response0 stable deduplication; other perturbations authored, not recovered model samples"
+}
