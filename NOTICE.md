@@ -1,0 +1,1 @@
+The MIT license covers original study code, authored cases and website. Mathematical/algorithmic source: Endres et al. (2024), DOI10.1145/3660791, Fig.1 and Section2.1. The source paper is CC BY4.0 and the linked repository has its own Microsoft MIT license. No source code, paper assets or generated artifacts are redistributed. All original materials retain their rights.
