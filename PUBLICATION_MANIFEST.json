@@ -1,0 +1,136 @@
+{
+  "scope": "Reviewed public derivative; manifest excludes its own hash",
+  "files": [
+    {
+      "path": ".github/workflows/pages.yml",
+      "bytes": 1124,
+      "sha256": "a2531183aa955dfe5bf94d14f883c4566d78ddeb929534ef98e4da8499f1b1ff"
+    },
+    {
+      "path": "FINDINGS.md",
+      "bytes": 3268,
+      "sha256": "7045fa36f17ea090edf06eae2b07743f06f3637f3e1f30a12b914baa9db172c4"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1070,
+      "sha256": "1569586c389171d91787d154fcc61fda7f884812ebc9854855e683850a124724"
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 374,
+      "sha256": "97cbfb9555f75278ddd2e4c112c073f1f2878c43e9dac6d90d189bfd4a7eba01"
+    },
+    {
+      "path": "QUALITY.md",
+      "bytes": 1775,
+      "sha256": "1f60351afc8fc92bb190e529f9bb9c4667982598dd9fb3705b54d53b37096561"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1776,
+      "sha256": "d7f24249f0f6ed059f66fc0f47eff8c8e8da3d461b6c8a67c9005ea788a29bfc"
+    },
+    {
+      "path": "SOURCES.md",
+      "bytes": 2316,
+      "sha256": "9d2f8c045e15b3f0325338bab98a0ebbd1b20fdbba93ba92354180c85e94352d"
+    },
+    {
+      "path": "analysis/downloads.json",
+      "bytes": 174,
+      "sha256": "e04b68ff55d7eb414052fa3ac8c4b12cca218a97b209e5dc2eb4cc53a56e28ec"
+    },
+    {
+      "path": "analysis/environment.json",
+      "bytes": 214,
+      "sha256": "2533c69fc1c287d78379d05773d02f4f38251eff821a6709cf1cb51d69b751a3"
+    },
+    {
+      "path": "analysis/replay.json",
+      "bytes": 126,
+      "sha256": "369c73a5e0cae9ab4f6f09a4dd107eaaa389491b4640e01332ce24d1353edaf9"
+    },
+    {
+      "path": "analysis/validation.json",
+      "bytes": 780,
+      "sha256": "ed7368f93d401ff0f1462fa0326ee5d66dface36e1f96f039bf81666593adf13"
+    },
+    {
+      "path": "build.py",
+      "bytes": 833,
+      "sha256": "30b29dd020e0f08b4ab698e3ee15abef186385477680b23c31c1a57249503176"
+    },
+    {
+      "path": "code/check.py",
+      "bytes": 6365,
+      "sha256": "6dcb2a3589239d0e72742621dfc2d7d48d60911b25d7b742df98ba86de838f98"
+    },
+    {
+      "path": "code/run.py",
+      "bytes": 4805,
+      "sha256": "7e6ddaf75e94705f5d972f1735e2842392342b29a095ef11ca733f2899144d64"
+    },
+    {
+      "path": "results/study.json",
+      "bytes": 89463,
+      "sha256": "e18831069e510fc160f7521e9c4388c44b58c299bc9f0e48f8cd6f06806407f1"
+    },
+    {
+      "path": "src/app.js",
+      "bytes": 11606,
+      "sha256": "5c9de7d068b27718e20cafbc6dafa9990d7d75acd6f3e52f4aa484cb5a931c24"
+    },
+    {
+      "path": "study/PROTOCOL.md",
+      "bytes": 5918,
+      "sha256": "7d2dc9f6654fba5977b734c78e788eb2a96b8a4bdf7b02d72f8b6be53aa144c0"
+    },
+    {
+      "path": "study/inputs.json",
+      "bytes": 1454,
+      "sha256": "17a4b24807378b7717993a8846a0475d6af9e9a0be3008b778a8041da5f3f4c5"
+    },
+    {
+      "path": "study/seal.json",
+      "bytes": 335,
+      "sha256": "bc56858b9e948beaad257cea558033d53edbc36751c066566bfcca9aa1110db6"
+    },
+    {
+      "path": "wait_for_artifact.py",
+      "bytes": 882,
+      "sha256": "09a93b9229fc24c12dc1af2f491efe763ba3f2a4ad3188c97fd3e5d72b94258b"
+    },
+    {
+      "path": "website/404.html",
+      "bytes": 258,
+      "sha256": "971b777e99df823c9266042c41b9970e22db47d58945df0ae8428a7e0b4d66ea"
+    },
+    {
+      "path": "website/app.5c9de7d068b27718.js",
+      "bytes": 11606,
+      "sha256": "5c9de7d068b27718e20cafbc6dafa9990d7d75acd6f3e52f4aa484cb5a931c24"
+    },
+    {
+      "path": "website/index.html",
+      "bytes": 10053,
+      "sha256": "dfbc6958de8afbfe0d82d02c2ea8fcad85547974508495c2df83c90c9ee4a74b"
+    },
+    {
+      "path": "website/study.json",
+      "bytes": 89463,
+      "sha256": "e18831069e510fc160f7521e9c4388c44b58c299bc9f0e48f8cd6f06806407f1"
+    },
+    {
+      "path": "website/style.css",
+      "bytes": 6362,
+      "sha256": "9ed2f54651ed8cb7e7441297ba7cb96ce8fcd99d7b6e82c014013c11586eafde"
+    }
+  ],
+  "staged_blob_scan": {
+    "patterns": 5,
+    "hits": 0,
+    "limitation": "Pattern scan, not a universal absence proof"
+  },
+  "excluded": "Source acquisitions, generated source programs, private mail, screenshots, credentials and internal execution history"
+}

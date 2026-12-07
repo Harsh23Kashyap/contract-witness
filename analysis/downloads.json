@@ -1,0 +1,7 @@
+{
+  "pair122_contract1_checked": true,
+  "contract_summary_equal": true,
+  "filtered_pairs_checked": 2160,
+  "mutant_outputs_checked": 1210,
+  "mutant_summary_equal": true
+}
